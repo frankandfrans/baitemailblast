@@ -104,7 +104,10 @@ const subjectLine = useCurrentSubject || !customSubject
   : customSubject;
 
 await transporter.sendMail({
-  from: process.env.MAIL_FROM,
+  from: {
+    name: "Frank & Fran's Bait & Tackle",
+    address: process.env.MAIL_FROM
+  },
   bcc: emails,
   subject: subjectLine,
   html,
