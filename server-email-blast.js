@@ -55,66 +55,58 @@ app.post('/send-blast', upload.fields([
   const html = `
 <div style="text-align:center;max-width:600px;margin:0 auto;font-family:Arial,Helvetica,sans-serif;">
 
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:550px;table-layout:fixed;margin:0 auto 20px auto;">
-    <tr>
-      <td width="20%" align="center" valign="middle" style="padding:4px;">
-        <a href="https://hatteras-island.com/apparel/" style="display:block;text-decoration:none;" target="_blank">
-          <img src="https://cdn11.bigcommerce.com/s-1q7ziyvjej/images/stencil/500x659/products/7206/40086/fandf-bad-mahi-short-sleeve-no-pocket__03573.1797539197.jpg?c=1" alt="Frank &amp; Fran's Bad Mahi fishing shirt" width="82" style="display:block;width:100%;max-width:82px;height:auto;margin:0 auto;border:0;" />
-        </a>
-      </td>
-      <td width="20%" align="center" valign="middle" style="padding:4px;">
-        <a href="https://hatteras-island.com/rods/" style="display:block;text-decoration:none;" target="_blank">
-          <img src="https://cdn11.bigcommerce.com/s-1q7ziyvjej/images/stencil/500x659/products/8101/38924/quantum-quantum-zeal-spinning-rod__33314.1794684260.jpg?c=1" alt="Quantum Zeal fishing rod" width="82" style="display:block;width:100%;max-width:82px;height:auto;margin:0 auto;border:0;" />
-        </a>
-      </td>
-      <td width="20%" align="center" valign="middle" style="padding:4px;">
-        <a href="https://hatteras-island.com/reels/" style="display:block;text-decoration:none;" target="_blank">
-          <img src="https://cdn11.bigcommerce.com/s-1q7ziyvjej/images/stencil/500x659/products/7936/34060/tsunami-tsunami-guard-spinning-reel__39254.1786654760.jpg?c=1" alt="Tsunami Guard spinning reel" width="82" style="display:block;width:100%;max-width:82px;height:auto;margin:0 auto;border:0;" />
-        </a>
-      </td>
-      <td width="20%" align="center" valign="middle" style="padding:4px;">
-        <a href="https://hatteras-island.com/tools/" style="display:block;text-decoration:none;" target="_blank">
-          <img src="https://cdn11.bigcommerce.com/s-1q7ziyvjej/images/stencil/500x659/products/8077/38314/danco-danco-lunar-i-7.5-aluminum-pliers-w-sheath__17823.1791917264.jpg?c=1" alt="Danco fishing pliers" width="82" style="display:block;width:100%;max-width:82px;height:auto;margin:0 auto;border:0;" />
-        </a>
-      </td>
-      <td width="20%" align="center" valign="middle" style="padding:4px;">
-        <a href="https://hatteras-island.com/fishing-accessories/" style="display:block;text-decoration:none;" target="_blank">
-          <img src="https://cdn11.bigcommerce.com/s-1q7ziyvjej/images/stencil/500x659/products/6035/38355/anglers-fish-n-mate-fish-n-mate-839-4-wheel-cart__57177.1791917978.jpg?c=1" alt="Angler's Fish-N-Mate beach cart" width="82" style="display:block;width:100%;max-width:82px;height:auto;margin:0 auto;border:0;" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td width="20%" align="center" valign="top" style="padding:4px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;">
-        <a href="https://hatteras-island.com/apparel/" style="color:#0078a0;text-decoration:none;" target="_blank">APPAREL</a>
-      </td>
-      <td width="20%" align="center" valign="top" style="padding:4px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;">
-        <a href="https://hatteras-island.com/rods/" style="color:#0078a0;text-decoration:none;" target="_blank">RODS</a>
-      </td>
-      <td width="20%" align="center" valign="top" style="padding:4px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;">
-        <a href="https://hatteras-island.com/reels/" style="color:#0078a0;text-decoration:none;" target="_blank">REELS</a>
-      </td>
-      <td width="20%" align="center" valign="top" style="padding:4px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;">
-        <a href="https://hatteras-island.com/tools/" style="color:#0078a0;text-decoration:none;" target="_blank">TOOLS</a>
-      </td>
-      <td width="20%" align="center" valign="top" style="padding:4px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;">
-        <a href="https://hatteras-island.com/fishing-accessories/" style="color:#0078a0;text-decoration:none;" target="_blank">GEAR</a>
-      </td>
-    </tr>
-  </table>
-
   <img src="cid:logo" style="max-width:200px;" />
 
   <h2 style="color:#0078a0;">${messageText}</h2>
 
   ${productImageHtml}
 
-  <p>
-    <a href="https://hatteras-island.com/apparel/">APPAREL</a> |
-    <a href="https://hatteras-island.com/rods/">RODS</a> |
-    <a href="https://hatteras-island.com/reels/">REELS</a> |
-    <a href="https://hatteras-island.com/tools/">TOOLS</a> |
-    <a href="https://hatteras-island.com/fishing-accessories/">GEAR</a>
-  </p>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;table-layout:fixed;margin:24px auto 12px auto;">
+    <tr>
+      <td width="20%" align="center" valign="middle" style="padding:4px;">
+        <a href="https://hatteras-island.com/apparel/" style="display:block;text-decoration:none;" target="_blank">
+          <img src="https://cdn11.bigcommerce.com/s-1q7ziyvjej/images/stencil/500x659/products/7366/39968/fandf-inshore-camo-chasing-metal-hooded-wicking__99895.1797538109.jpg?c=1" alt="F&amp;F Inshore Camo Chasing Metal Hooded Wicking" width="110" style="display:block;width:100%;max-width:110px;height:auto;margin:0 auto;border:0;" />
+        </a>
+      </td>
+      <td width="20%" align="center" valign="middle" style="padding:4px;">
+        <a href="https://hatteras-island.com/rods/" style="display:block;text-decoration:none;" target="_blank">
+          <img src="https://cdn11.bigcommerce.com/s-1q7ziyvjej/images/stencil/1280x1280/products/6084/38395/ninja-tackle-ninja-tackle-133-dagger-bomber-surf-rod__62847.1791918814.jpg?c=1" alt="Ninja Tackle Dagger Bomber surf rod handle and reel seat" width="110" style="display:block;width:100%;max-width:110px;height:auto;margin:0 auto;border:0;" />
+        </a>
+      </td>
+      <td width="20%" align="center" valign="middle" style="padding:4px;">
+        <a href="https://hatteras-island.com/reels/" style="display:block;text-decoration:none;" target="_blank">
+          <img src="https://cdn11.bigcommerce.com/s-1q7ziyvjej/images/stencil/500x659/products/5283/35986/penn-fishing-tackle-penn-fathom-ii-star-drag-conventional-reel__81763.1789324872.jpg?c=1" alt="Penn Fathom II Star Drag Conventional Reel" width="110" style="display:block;width:100%;max-width:110px;height:auto;margin:0 auto;border:0;" />
+        </a>
+      </td>
+      <td width="20%" align="center" valign="middle" style="padding:4px;">
+        <a href="https://hatteras-island.com/tools/" style="display:block;text-decoration:none;" target="_blank">
+          <img src="https://cdn11.bigcommerce.com/s-1q7ziyvjej/images/stencil/500x659/products/5548/39418/sord-fishing-products-knives__77918.1797106140.jpg?c=1" alt="SORD fishing knife" width="110" style="display:block;width:100%;max-width:110px;height:auto;margin:0 auto;border:0;" />
+        </a>
+      </td>
+      <td width="20%" align="center" valign="middle" style="padding:4px;">
+        <a href="https://hatteras-island.com/fishing-accessories/" style="display:block;text-decoration:none;" target="_blank">
+          <img src="https://cdn11.bigcommerce.com/s-1q7ziyvjej/images/stencil/1280x1280/products/5048/40272/anglers-fish-n-mate-surf-mate-692-10-rod-cooler-rack__56339.1798403059.jpg?c=1" alt="Surf-Mate 692 10-Rod Cooler Rack" width="110" style="display:block;width:100%;max-width:110px;height:auto;margin:0 auto;border:0;" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="20%" align="center" valign="top" style="padding:6px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;">
+        <a href="https://hatteras-island.com/apparel/" style="color:#0078a0;text-decoration:none;" target="_blank">APPAREL</a>
+      </td>
+      <td width="20%" align="center" valign="top" style="padding:6px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;">
+        <a href="https://hatteras-island.com/rods/" style="color:#0078a0;text-decoration:none;" target="_blank">RODS</a>
+      </td>
+      <td width="20%" align="center" valign="top" style="padding:6px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;">
+        <a href="https://hatteras-island.com/reels/" style="color:#0078a0;text-decoration:none;" target="_blank">REELS</a>
+      </td>
+      <td width="20%" align="center" valign="top" style="padding:6px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;">
+        <a href="https://hatteras-island.com/tools/" style="color:#0078a0;text-decoration:none;" target="_blank">TOOLS</a>
+      </td>
+      <td width="20%" align="center" valign="top" style="padding:6px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;">
+        <a href="https://hatteras-island.com/fishing-accessories/" style="color:#0078a0;text-decoration:none;" target="_blank">GEAR</a>
+      </td>
+    </tr>
+  </table>
 
 
   <p style="font-size:12px;color:#777;margin-top:20px;">
